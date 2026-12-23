@@ -69,5 +69,4 @@ University of Washington Bothell Bachelor of Science – Earth System Science - 
 - Collaborated with a team to design an experiment, collect measurements, and investigate changes in mechanical energy.
 - Analyzed experimental data and developed graphical visualizations to identify trends and evaluate results.
 - Presented research methodology, findings, and conclusions through a collaborative presentation.
-- ⚡ Fun fact: ...
--->
+
